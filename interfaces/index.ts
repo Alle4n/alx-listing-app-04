@@ -41,3 +41,15 @@ export interface BookingDetails {
   totalNights: number;
   startDate: string;
 }
+
+export interface Property {
+  id: number;
+  title: string;
+  description: string;
+  price: number;
+  location: string;
+  imageUrl: string;
+  bedrooms: number;
+  bathrooms: number;
+  guests: number;
+}
